@@ -1,0 +1,158 @@
+{
+  "id": "tenko.viewer.parquet",
+  "name": "Parquet explorer",
+  "version": "0.9.2",
+  "description": "Browse pages of rows, compare distant columns and check column names. A personal copy can rearrange the controls around the table and change how its rows look.",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "capabilities": {},
+  "contributes": {
+    "documentLayout": {
+      "widget": "tools",
+      "format": "parquet"
+    },
+    "widgets": [
+      {
+        "id": "tools",
+        "label": "Parquet explorer",
+        "icon": "layout",
+        "menus": [
+          "panel"
+        ],
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "settings": {
+      "fields": [
+        {
+          "id": "layout",
+          "type": "select",
+          "label": "Reading tools",
+          "default": "read",
+          "options": [
+            {
+              "value": "read",
+              "label": "Read by page"
+            },
+            {
+              "value": "compare",
+              "label": "Compare columns"
+            }
+          ]
+        },
+        {
+          "id": "page-percent",
+          "type": "number",
+          "label": "Page step (% of visible height)",
+          "default": 90,
+          "min": 25,
+          "max": 100,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "column-count",
+          "type": "number",
+          "label": "Maximum column names to show",
+          "default": 24,
+          "min": 1,
+          "max": 50,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "bar-position",
+          "type": "select",
+          "label": "Reading bar",
+          "default": "top",
+          "options": [
+            {
+              "value": "top",
+              "label": "Above the document"
+            },
+            {
+              "value": "bottom",
+              "label": "Below the document"
+            }
+          ]
+        },
+        {
+          "id": "rows-per-window",
+          "type": "number",
+          "label": "Rows per window",
+          "default": 500,
+          "min": 50,
+          "max": 2000,
+          "integer": true,
+          "step": 1
+        },
+        {
+          "id": "column-order",
+          "type": "select",
+          "label": "Column order",
+          "default": "source",
+          "options": [
+            {
+              "value": "source",
+              "label": "As saved"
+            },
+            {
+              "value": "name",
+              "label": "By name"
+            }
+          ]
+        },
+        {
+          "id": "numbers",
+          "type": "select",
+          "label": "Numbers",
+          "default": "compact",
+          "options": [
+            {
+              "value": "compact",
+              "label": "Compact"
+            },
+            {
+              "value": "exact",
+              "label": "Full precision"
+            }
+          ]
+        },
+        {
+          "id": "empty-cells",
+          "type": "select",
+          "label": "Missing values",
+          "default": "blank",
+          "options": [
+            {
+              "value": "blank",
+              "label": "Leave blank"
+            },
+            {
+              "value": "null",
+              "label": "Show null"
+            }
+          ]
+        }
+      ]
+    },
+    "orchestration": {
+      "intent": "parquet-viewer",
+      "description": "Browse a Parquet dataset by row group, page or column and inspect its field names.",
+      "keywords": [
+        "parquet",
+        "parquet viewer",
+        "parquet file",
+        "parquet columns",
+        "parquet rows"
+      ],
+      "domains": [
+        "documents",
+        "vault"
+      ]
+    }
+  }
+}
