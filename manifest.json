@@ -1,9 +1,23 @@
 {
   "id": "tenko.viewer.parquet",
   "name": "Parquet explorer",
-  "version": "0.9.2",
+  "version": "0.9.3",
   "description": "Browse pages of rows, compare distant columns and check column names. A personal copy can rearrange the controls around the table and change how its rows look.",
   "runtime": "wasm",
+  "activation": {
+    "fileExtensions": [
+      ".parquet"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "document"
+    ],
+    "optional": [
+      "history"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "capabilities": {},

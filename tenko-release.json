@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "tenko.viewer.parquet",
-  "tag": "v0.9.2",
+  "tag": "v0.9.3",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2234,
-      "sha256": "acbcd712fd37106956e193eec0bad51ba4b4353f4404279f66743dce764a611b"
+      "sha256": "ef0f6b0b50199040004cb0a7b0c4febbc62c906009f2f16f002043ac93421a19"
     },
     {
       "path": "manifest.json",
-      "bytes": 3754,
-      "sha256": "0d68a5dea834f0edcaa6e772cc12305be1eb82dfd25f2df67cee0da72c38d72c"
+      "bytes": 3945,
+      "sha256": "a16c4e9ca6a55d920c4d1a31a513cd9602463ce38be15acfd159429beb2d8428"
     },
     {
       "path": "sdk/Cargo.toml",
@@ -66,14 +66,14 @@
   ],
   "assets": [
     {
-      "path": "4ce067a8cd14f5cc711047ee38f26c11bfd36652d74ae61283287fbc4aa8486f.json",
-      "bytes": 39274,
-      "sha256": "4ce067a8cd14f5cc711047ee38f26c11bfd36652d74ae61283287fbc4aa8486f"
+      "path": "bbbfcdb5cb6386b6e6b3b5527d2e2ef185ce57255638c386f8b3eb29dfccade0.json",
+      "bytes": 39497,
+      "sha256": "bbbfcdb5cb6386b6e6b3b5527d2e2ef185ce57255638c386f8b3eb29dfccade0"
     },
     {
-      "path": "tenko.viewer.parquet-0.9.2.tar.gz",
-      "bytes": 83913,
-      "sha256": "5a1f3a46dc208dc7148bcea3ce488a3495576a4951a8ea2d48b2196afba4af19"
+      "path": "tenko.viewer.parquet-0.9.3.tar.gz",
+      "bytes": 83982,
+      "sha256": "537c875976567c3fb2f4be4049d51f2a8eb87a211fb14382ee3b0815f6bdf8ea"
     }
   ]
 }
